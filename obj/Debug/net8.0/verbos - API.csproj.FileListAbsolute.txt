@@ -1,0 +1,32 @@
+C:\Users\486568624\Documents\verbos - API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\486568624\Documents\verbos - API\bin\Debug\net8.0\appsettings.json
+C:\Users\486568624\Documents\verbos - API\bin\Debug\net8.0\verbos - API.exe
+C:\Users\486568624\Documents\verbos - API\bin\Debug\net8.0\verbos - API.deps.json
+C:\Users\486568624\Documents\verbos - API\bin\Debug\net8.0\verbos - API.runtimeconfig.json
+C:\Users\486568624\Documents\verbos - API\bin\Debug\net8.0\verbos - API.dll
+C:\Users\486568624\Documents\verbos - API\bin\Debug\net8.0\verbos - API.pdb
+C:\Users\486568624\Documents\verbos - API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\486568624\Documents\verbos - API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\486568624\Documents\verbos - API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\486568624\Documents\verbos - API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\verbos - API.csproj.AssemblyReference.cache
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\verbos - API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\verbos - API.AssemblyInfoInputs.cache
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\verbos - API.AssemblyInfo.cs
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\verbos - API.csproj.CoreCompileInputs.cache
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\verbos - API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\verbos - API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\staticwebassets\msbuild.verbos - API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\staticwebassets\msbuild.build.verbos - API.props
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.verbos - API.props
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.verbos - API.props
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\scopedcss\bundle\verbos - API.styles.css
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\verbos -.993A97A8.Up2Date
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\verbos - API.dll
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\refint\verbos - API.dll
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\verbos - API.pdb
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\verbos - API.genruntimeconfig.cache
+C:\Users\486568624\Documents\verbos - API\obj\Debug\net8.0\ref\verbos - API.dll
